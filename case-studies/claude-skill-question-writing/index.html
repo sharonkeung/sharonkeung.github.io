@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenario-Based Question Writing with a Claude Skill | Sharon Keung</title>
+<meta name="description" content="Turn a repetitive task into a reliable and repeatable AI workflow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../../">Sharon Keung</a>
+    <button class="menu-btn" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="../../#case-studies">Case Studies</a></li>
+      <li><a href="../../#about">About</a></li>
+      <li><a href="../../#contact">Let's Connect</a></li>
+    </ul>
+  </div>
+</header>
+<main class="wrap">
+  <a class="back" href="../../#case-studies">&larr; Case Studies</a>
+  <div class="cs-top">
+    <div class="cs-intro">
+      <h1>Scenario-Based Question Writing with a Claude Skill</h1>
+      <p class="lead">Turn a repetitive task into a reliable and repeatable AI workflow.</p>
+    </div>
+    <div class="cs-hero"><img src="../../images/case-studies/claude-skill-question-writing-hero.jpg" alt="Screenshot of Scenario-Based Question Writing with a Claude Skill"></div>
+  </div>
+  <article class="cs">
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Workflow designer and quality reviewer</dd></div>
+      <div><dt>Timeline</dt><dd>1 week</dd></div>
+    </dl>
+
+    <h2>Business Goal</h2>
+      <p>Produce consistent knowledge-check content faster, without losing quality.</p>
+
+    <h2>Problem Statement</h2>
+      <p>All product and process update modules needed a fresh set of knowledge-check questions, which made it a repetitive and time-heavy task.</p>
+
+    <h2>Solution</h2>
+      <p>Rather than prompting whenever I needed a new set of knowledge check questions, I built a Claude skill that turns policy content into scenario-based multiple-choice questions, turning my expertise into reusable instructions.</p>
+      <p>Key decisions included:</p>
+      <ul>
+        <li>Scoping the skill to include email and chat processes for the Customer Experience department only, with an alert for out-of-scope content.</li>
+        <li>Grounding every question in source material, so Claude never fills gaps from outside knowledge and asks me when something is unclear.</li>
+        <li>Keeping a human in the loop: I defined what “good” looks like upfront. Claude confirms the question count, and I then validate the generated questions, tweaking or removing anything that doesn’t fit our quality standards.</li>
+        <li>Setting a quality bar with real examples: I tested the skill by generating 5 sample questions and supplied my existing questions as the benchmark for Claude’s output.</li>
+      </ul>
+
+    <!-- To add a video: <div class="embed"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video" allowfullscreen></iframe></div> -->
+    <h2>Impact</h2>
+      <p>I shortened content creation time from 4-5 hours to 1-2 hours, set guardrails to manage risks, validated outputs against training standards, and maintained quality through my review.</p>
+
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">&copy; Sharon Keung</div>
+</footer>
+<script src="../../js/main.js"></script>
+</body>
+</html>
